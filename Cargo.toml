@@ -5,3 +5,5 @@ edition = "2024"
 
 [dependencies]
 image = "0.25.10"
+opencv = { version = "0.102.0", default-features = false, features = ["clang-runtime", "objdetect", "imgproc", "imgcodecs"] }
+rand = "0.10.4"
